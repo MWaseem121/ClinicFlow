@@ -1,0 +1,20 @@
+{
+  "name": "ClinicFlow — کلینک قطار مینجمنٹ",
+  "short_name": "ClinicFlow",
+  "description": "Queue & patient management for clinics — قطار اور مریض مینجمنٹ",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "id": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#061413",
+  "theme_color": "#0f8a80",
+  "categories": ["medical", "productivity", "business"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
